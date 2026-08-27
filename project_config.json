@@ -1,0 +1,16 @@
+{
+  "slug": "genad-studio",
+  "title": "GenAd Studio: Agentic Short-Video Advertising Lab",
+  "case": "Project Case 05",
+  "kind": "genad",
+  "domain": "Generative Media",
+  "description": "A completed agentic advertising lab that creates short-video variants, scores them with review gates, simulates A/B outcomes, and selects winning creative directions.",
+  "question": "How can generative media improve creative throughput while preserving brand safety, quality gates, and human creative control?",
+  "methods": [
+    "Agent Workflow",
+    "Rubric Scoring",
+    "Brand Safety",
+    "A/B Simulation"
+  ],
+  "seed": 202605
+}

@@ -1,0 +1,17 @@
+persona,hook,script,hook_score,brand_consistency,brand_safety,visual_coherence,cta_strength,total_score,impressions,conversions,conversion_rate
+value seeker,save time,"Open with save time, show a value seeker pain point, demonstrate product value, close with a clean CTA.",70,86,94,78,74,81.28,2600,68,0.0262
+value seeker,reduce uncertainty,"Open with reduce uncertainty, show a value seeker pain point, demonstrate product value, close with a clean CTA.",74,86,94,81,74,82.7,2780,73,0.0263
+value seeker,feel premium,"Open with feel premium, show a value seeker pain point, demonstrate product value, close with a clean CTA.",78,86,94,84,74,84.12,2960,78,0.0264
+value seeker,act now,"Open with act now, show a value seeker pain point, demonstrate product value, close with a clean CTA.",82,86,89,87,79,85.04,3140,83,0.0264
+tech enthusiast,save time,"Open with save time, show a tech enthusiast pain point, demonstrate product value, close with a clean CTA.",72,89,94,78,76,82.66,2720,82,0.0301
+tech enthusiast,reduce uncertainty,"Open with reduce uncertainty, show a tech enthusiast pain point, demonstrate product value, close with a clean CTA.",76,89,94,81,76,84.08,2900,88,0.0303
+tech enthusiast,feel premium,"Open with feel premium, show a tech enthusiast pain point, demonstrate product value, close with a clean CTA.",80,89,94,84,76,85.5,3080,94,0.0305
+tech enthusiast,act now,"Open with act now, show a tech enthusiast pain point, demonstrate product value, close with a clean CTA.",84,89,89,87,81,86.42,3260,100,0.0307
+family planner,save time,"Open with save time, show a family planner pain point, demonstrate product value, close with a clean CTA.",74,92,94,78,78,84.04,2840,75,0.0264
+family planner,reduce uncertainty,"Open with reduce uncertainty, show a family planner pain point, demonstrate product value, close with a clean CTA.",78,92,94,81,78,85.46,3020,80,0.0265
+family planner,feel premium,"Open with feel premium, show a family planner pain point, demonstrate product value, close with a clean CTA.",82,92,94,84,78,86.88,3200,85,0.0266
+family planner,act now,"Open with act now, show a family planner pain point, demonstrate product value, close with a clean CTA.",86,92,89,87,83,87.8,3380,91,0.0269
+urban commuter,save time,"Open with save time, show a urban commuter pain point, demonstrate product value, close with a clean CTA.",76,86,94,78,80,83.44,2960,78,0.0264
+urban commuter,reduce uncertainty,"Open with reduce uncertainty, show a urban commuter pain point, demonstrate product value, close with a clean CTA.",80,86,94,81,80,84.86,3140,83,0.0264
+urban commuter,feel premium,"Open with feel premium, show a urban commuter pain point, demonstrate product value, close with a clean CTA.",84,86,94,84,80,86.28,3320,88,0.0265
+urban commuter,act now,"Open with act now, show a urban commuter pain point, demonstrate product value, close with a clean CTA.",88,86,89,87,85,87.2,3500,94,0.0269
