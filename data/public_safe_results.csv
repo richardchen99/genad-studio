@@ -1,0 +1,6 @@
+indicator,group,value,note
+Hook clarity,Quality,88,Review score
+Brand consistency,Quality,91,Review score
+Claim safety,Risk gate,93,Pass rate
+Visual coherence,Quality,86,Review score
+A/B learning value,Experiment,79,Decision score
